@@ -2,6 +2,11 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Note: Agenda items from participants are very welcome and can be communicated in advance to Marcel Hanselmann, project manager 'Laborprojektgruppe'.
 
+### VideoConference Mon 11.3.2024, 2:00 PM - 3:00 PM
+
+#### Agenda
+
+
 *Google Meet:*
 
 *[Join the video meeting](https://meet.google.com/zkw-qdbc-yov)*
@@ -14,7 +19,7 @@ Use the current version of one of these browsers: Google Chrome, Mozilla Firefox
 
 ## History:
 
-### VideoConference Mon 26.3.2024, 2:00 PM - 3:00 PM
+### VideoConference Mon 26.2.2024, 2:00 PM - 3:00 PM
 
 #### Agenda
 
