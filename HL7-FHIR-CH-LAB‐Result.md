@@ -8,8 +8,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 1. Begrüssung, Vorstellungsrunde
 2. Laborprojektgruppe
-  * Entstehung, frühere Projekte
-  * Beteiligte Organisationen: HL7, IHE, FAMH, SULM
+     * Entstehung, frühere Projekte
+     * Beteiligte Organisationen: HL7, IHE, FAMH, SULM
 3. Info Projekt, Projektstand
 4. Timetable (HL7 Ballot)
      * 10.05.2024 - IG delivery
