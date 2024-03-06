@@ -25,5 +25,5 @@ Note: Agenda items from participants are very welcome and can be communicated in
 5. Einführung: [20240226_Einführung](https://docs.google.com/presentation/u/0/d/1qMaQQxFB0b_9QHZnqDuDjK0DwRNA-YlqVLXUHmeRGiQ/edit)
 6. Feedback
 
-### note: The VideoCall will take place every 2 Weeks on each Monday 2:00 PM - 3:00 PM
+note: The VideoCall will take place every 2 Weeks on each Monday 2:00 PM - 3:00 PM
 
