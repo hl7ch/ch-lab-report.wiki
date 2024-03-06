@@ -6,7 +6,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 #### Agenda
 1. Begrüssung
-2. Laborprojektgruppe
+2. Laborprojektgruppe [20240226_Einführung](https://docs.google.com/presentation/u/0/d/1qMaQQxFB0b_9QHZnqDuDjK0DwRNA-YlqVLXUHmeRGiQ)
 3. Info Projektstand
 4. Timetable (HL7 Ballot)
      * 10.05.2024 - IG delivery
