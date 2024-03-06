@@ -22,8 +22,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * 29.11.2024 - Publication of result of voting procedure, start of objection period
      * 13.12.2024 - End of objection period
   [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
-5. Einführung: [20240226_Einführung](https://docs.google.com/presentation/u/0/d/1qMaQQxFB0b_9QHZnqDuDjK0DwRNA-YlqVLXUHmeRGiQ/edit)
+5. Einführung: [20240226_Einführung](https://docs.google.com/presentation/u/0/d/1qMaQQxFB0b_9QHZnqDuDjK0DwRNA-YlqVLXUHmeRGiQ)
 6. Feedback
-
-note: The VideoCall will take place every 2 Weeks on each Monday 2:00 PM - 3:00 PM
+7. Teilnehmer: Patrick Walser, Ursin Jenni, Petra Wöhler, Marie Louise Klein, Jürg Bleuer, Thomas Weilenmann, Mario Fischer, Mario Rauer, Anne Köhn, Michael Feuz, Chrisof Schneider, Mathias Walker, Marcel Hanselmann (13)
+note: The VideoCall will take place every 2 Weeks on each Monday 2:00 PM - 3:00 PM except cancelled
 
