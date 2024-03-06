@@ -7,8 +7,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
 #### Agenda
 
 * [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
-    * [#59](https://github.com/hl7ch/ch-lab-report/issues/59)
-    * [#59](https://github.com/hl7ch/ch-lab-report/issues/59)
+    * [#59](https://github.com/hl7ch/ch-lab-report/issues/59) Examples of CH LAB-Results Documents
+    * [#59](https://github.com/hl7ch/ch-lab-report/issues/59) Specific Profiles for DiagnosticReports
 
 
 
