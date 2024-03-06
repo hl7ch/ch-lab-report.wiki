@@ -5,12 +5,26 @@ Note: Agenda items from participants are very welcome and can be communicated in
 ### VideoConference Mon 11.3.2024, 2:00 PM - 3:00 PM
 
 #### Agenda
+1. Begrüssung
+2. Laborprojektgruppe
+3. Info Projektstand
+4. Timetable (HL7 Ballot)
+     * 10.05.2024 - IG delivery
+     * 14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter
+     * 17.05.2024 - Publication of FHIR IG's
+     * 05.08.2024 - End of registration for voting
+     * 06.08.2024 - Start of ballot
+     * 30.09.2024 - End of voting procedure
+     * 18.10.2024 - Publication of interim result of voting procedure to participants
+     * 29.11.2024 - Publication of result of voting procedure, start of objection period
+     * 13.12.2024 - End of objection period
+  [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
 
-* [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
+5. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
     * [#59](https://github.com/hl7ch/ch-lab-report/issues/59) Examples of CH LAB-Results Documents
     * [#59](https://github.com/hl7ch/ch-lab-report/issues/59) Specific Profiles for DiagnosticReports
 
-
+6. Teilnehmer
 
 *Google Meet:*
 
