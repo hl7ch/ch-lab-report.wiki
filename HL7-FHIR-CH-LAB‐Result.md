@@ -2,9 +2,21 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Note: Agenda items from participants are very welcome and can be communicated in advance to Marcel Hanselmann, project manager 'Laborprojektgruppe'.
 
-## VideoConference Mon 26.3.2024, 2:00 PM - 3:00 PM
+Google Meet:
 
-### Agenda
+Join the video meeting https://meet.google.com/ahb-pite-noh
+
+Otherwise, to join by phone, dial +41 43 430 96 52 and enter this PIN: 270 847 803# (view more phone numbers)
+
+Use the current version of one of these browsers: Google Chrome, Mozilla Firefox, Microsoft Edge, Apple Safari
+
+---
+
+## History:
+
+### VideoConference Mon 26.3.2024, 2:00 PM - 3:00 PM
+
+#### Agenda
 
 1. Begrüssung, Vorstellungsrunde
 2. Laborprojektgruppe
