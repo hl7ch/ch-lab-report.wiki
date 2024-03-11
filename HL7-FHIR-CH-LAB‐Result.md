@@ -7,7 +7,9 @@ Note: Agenda items from participants are very welcome and can be communicated in
 #### Agenda
 1. Begrüssung
 2. Laborprojektgruppe
+     * neue Mitglieder: Elisa Miniussi, Dejan Malesevic, beide labor team w
 3. Info Projektstand
+     * HL7 Europe Laboratory Report, [neue ballotierte Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). [Update CH LAB-Report](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/index.html)
 4. Timetable (HL7 Ballot)
      * 10.05.2024 - IG delivery
      * 14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter
