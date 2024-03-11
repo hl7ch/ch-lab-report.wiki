@@ -7,7 +7,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 #### Agenda
 1. Begrüssung
 2. Laborprojektgruppe
-     * neue Mitglieder: Elisa Miniussi, Dejan Malesevic, beide labor team w
+     * neue Mitglieder: Elisa Miniussi, Dejan Malesevic, beide labor team w; Raphael Etter, Labor Rothen
 3. Info Projektstand
      * HL7 Europe Laboratory Report, [neue ballotierte Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). [Update CH LAB-Report](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/index.html)
      * CBC Panel Observation [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ChLabCBC-panel-obs-ctn.html)
