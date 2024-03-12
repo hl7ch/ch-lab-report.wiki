@@ -2,6 +2,34 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Note: Agenda items from participants are very welcome and can be communicated in advance to Marcel Hanselmann, project manager 'Laborprojektgruppe'.
 
+### VideoConference Mon 25.3.2024, 2:15 PM - 3:15 PM
+
+#### Agenda
+1. Begrüssung
+2. Laborprojektgruppe
+     * neue Mitglieder: Elisa Miniussi, Dejan Malesevic, beide labor team w; Raphael Etter, Labor Rothen
+3. Info Projektstand
+     * HL7 Europe Laboratory Report, [neue ballotierte Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). [Update CH LAB-Report](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/index.html)
+     * CBC Panel Observation [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ChLabCBC-panel-obs-ctn.html)
+4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
+    * [#59](https://github.com/hl7ch/ch-lab-report/issues/59) Examples of CH LAB-Results Documents
+    * [#60](https://github.com/hl7ch/ch-lab-report/issues/60) Specific Profiles for DiagnosticReports
+
+5. Teilnehmer: Thomas Weilenmann, Patrick Walser, Michael Feuz, Peter Keller, Raphael Etter, Petra Wöhler, Christof Schneider, Mathias Maitrejean, Elisa Miniussis, Dejan Malesevic, Patrick Jolo, Corina von Känel, Petra Eisele (?)
+7. Entschuldigt: Reinhold Sojer, Ursin Jenni, Simon Walther
+
+*Google Meet:*
+
+*[Join the video meeting](https://meet.google.com/zkw-qdbc-yov)*
+
+*Otherwise, to join by phone, dial +41 43 430 94 04 and enter this PIN: 872 385 939‬# [view more phone numbers](https://tel.meet/zkw-qdbc-yov?pin=6272626449881&hs=1)*
+
+Use the current version of one of these browsers: Google Chrome, Mozilla Firefox, Microsoft Edge, Apple Safari
+
+---
+
+## History:
+
 ### VideoConference Mon 11.3.2024, 2:00 PM - 3:00 PM
 
 #### Agenda
@@ -37,10 +65,6 @@ Note: Agenda items from participants are very welcome and can be communicated in
 *Otherwise, to join by phone, dial +41 43 430 94 04 and enter this PIN: 872 385 939‬# [view more phone numbers](https://tel.meet/zkw-qdbc-yov?pin=6272626449881&hs=1)*
 
 Use the current version of one of these browsers: Google Chrome, Mozilla Firefox, Microsoft Edge, Apple Safari
-
----
-
-## History:
 
 ### VideoConference Mon 26.2.2024, 2:00 PM - 3:00 PM
 
