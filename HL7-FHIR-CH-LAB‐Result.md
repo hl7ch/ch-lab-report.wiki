@@ -27,7 +27,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * [#59](https://github.com/hl7ch/ch-lab-report/issues/59) Examples of CH LAB-Results Documents
     * [#60](https://github.com/hl7ch/ch-lab-report/issues/60) Specific Profiles for DiagnosticReports
 
-6. Teilnehmer: Raphael Etter, Michael Feuz, Petra Wöhler, Christof Schneider, Mathias Maitrejean, Peter Keller, Reinhold Sojer, Thomas Weilenmann, Elisa Miniussis, Dejan Malesevic, Patrick Jolo, Corina von Känel
+6. Teilnehmer: Raphael Etter, Michael Feuz, Petra Wöhler, Christof Schneider, Mathias Maitrejean, Peter Keller, Reinhold Sojer, Thomas Weilenmann, Elisa Miniussis, Dejan Malesevic, Patrick Jolo, Corina von Känel, Petra Eisele (?)
 7. Entschuldigt: Patrick Walser, Ursin Jenni, Simon Walther
 
 *Google Meet:*
