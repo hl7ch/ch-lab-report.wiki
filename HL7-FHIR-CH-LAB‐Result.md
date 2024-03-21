@@ -14,8 +14,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * Update CH ELM [here](https://fhir.ch/ig/ch-elm/index.html), Pilot mit 3 Laboren am Laufen, interessierte weitere Labore werden nächstens vom BAG kontaktiert zwecks onboarding mit limitierten Meldungen (anfangs nur Chlamydien und Gonokokken)
      * Update CH LAB-Report [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/changelog.html)
      * CBC Panel Observation [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ChLabCBC-panel-obs-ctn.html)
-     * Example 2-electrophoresis [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-2-electrophoresis.html), note: image is base64 encoded by presentedForm element in diagnosticReport
-     * Example 3-breath-test [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-3-breath-test.html), note: image is base64 encoded by presentedForm element in diagnosticReport
+     * Example 2-electrophoresis [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-2-electrophoresis.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport
+     * Example 3-breath-test [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-3-breath-test.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport
 4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
     * [#68](https://github.com/hl7ch/ch-lab-report/issues/68) Do we need Observation Panel Profiles?
     * [#69](https://github.com/hl7ch/ch-lab-report/issues/69) Observation grouper Categories
