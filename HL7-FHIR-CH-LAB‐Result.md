@@ -10,7 +10,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * neue Mitglieder: 
      * Austritte: Walter Fierz ist am 19. Februar 2024 leider verstorben.
 3. Info Projektstand
-     * HL7 Europe Laboratory Report, [neue ballotierte Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). [Update CH LAB-Report](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/index.html)
+     * HL7 Europe Laboratory Report, [neue ballotierte Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). 
+     * [Update CH LAB-Report](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/index.html)
      * CBC Panel Observation [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ChLabCBC-panel-obs-ctn.html)
      * Example 2-electrophoresis [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-2-electrophoresis.html), note: image is base64 encoded by presentedForm element in diagnosticReport
      * Example 3-breath-test [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-3-breath-test.html), note: image is base64 encoded by presentedForm element in diagnosticReport
