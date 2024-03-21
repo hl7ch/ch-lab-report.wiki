@@ -13,8 +13,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * HL7 Europe Laboratory Report, [neue ballotierte Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). [Update CH LAB-Report](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/index.html)
      * CBC Panel Observation [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ChLabCBC-panel-obs-ctn.html)
 4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
-    * [#59](https://github.com/hl7ch/ch-lab-report/issues/59) Examples of CH LAB-Results Documents
-    * [#60](https://github.com/hl7ch/ch-lab-report/issues/60) Specific Profiles for DiagnosticReports
+    * [#68](https://github.com/hl7ch/ch-lab-report/issues/68) Do we need Observation Panel Profiles?
+    * [#69](https://github.com/hl7ch/ch-lab-report/issues/69) Observation grouper Categories
 
 5. Teilnehmer: Thomas Weilenmann, Patrick Walser, Michael Feuz, Peter Keller, Raphael Etter, Petra Wöhler, Christof Schneider, Mathias Maitrejean, Elisa Miniussis, Dejan Malesevic, Patrick Jolo, Corina von Känel, Petra Eisele (?)
 7. Entschuldigt: Reinhold Sojer, Ursin Jenni, Simon Walther
