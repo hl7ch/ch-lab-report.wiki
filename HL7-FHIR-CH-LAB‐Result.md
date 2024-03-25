@@ -20,8 +20,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * [#68](https://github.com/hl7ch/ch-lab-report/issues/68) Do we need Observation Panel Profiles?
     * [#69](https://github.com/hl7ch/ch-lab-report/issues/69) Observation grouper Categories
 
-5. Teilnehmer: Thomas Weilenmann, Michael Feuz, Peter Keller, Raphael Etter, Petra Wöhler, Christof Schneider, Mathias Maitrejean, Elisa Miniussis, Dejan Malesevic, Patrick Jolo, Corina von Känel, Simon Walter
-7. Entschuldigt: Reinhold Sojer, Ursin Jenni, Patrick Walser
+5. Teilnehmer: Thomas Weilenmann, Michael Feuz, Peter Keller, Raphael Etter, Petra Wöhler, Christof Schneider, Mathias Maitrejean, Dejan Malesevic, Patrick Jolo, Corina von Känel, Simon Walter
+7. Entschuldigt: Reinhold Sojer, Ursin Jenni, Patrick Walser, Elisa Miniussis
 
 *Google Meet:*
 
