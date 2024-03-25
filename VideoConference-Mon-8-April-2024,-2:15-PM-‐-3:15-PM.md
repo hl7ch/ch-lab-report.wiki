@@ -8,7 +8,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 1. Begrüssung
 2. Laborprojektgruppe
      * neue Mitglieder: 
-     * Austritte: Walter Fierz ist am 19. Februar 2024 leider verstorben.
+     * Austritte
 3. Info Projektstand
      * HL7 Europe Laboratory Report, [neue ballotierte Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). 
      * Update CH ELM [here](https://fhir.ch/ig/ch-elm/index.html), Pilot mit 3 Laboren am Laufen, interessierte weitere Labore werden nächstens vom BAG kontaktiert zwecks onboarding mit limitierten Meldungen (anfangs nur Chlamydien und Gonokokken)
@@ -17,10 +17,13 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * Example 2-electrophoresis [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-2-electrophoresis.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport
      * Example 3-breath-test [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-3-breath-test.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport
 4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
+
     * [#68](https://github.com/hl7ch/ch-lab-report/issues/68) Do we need Observation Panel Profiles?
     * [#69](https://github.com/hl7ch/ch-lab-report/issues/69) Observation grouper Categories
+    * [#70](https://github.com/hl7ch/ch-lab-report/issues/70) Limit image size to 20 megabytes
+    * [#71](https://github.com/hl7ch/ch-lab-report/issues/71) Example of renal Insuffency
 
-5. Teilnehmer: Thomas Weilenmann, Michael Feuz, Peter Keller, Raphael Etter, Petra Wöhler, Christof Schneider, Mathias Maitrejean, Dejan Malesevic, Patrick Jolo, Corina von Känel, Simon Walter
+5. Teilnehmer: Thomas Weilenmann, Michael Feuz, Peter Keller, Petra Wöhler, Dejan Malesevic, Corina von Känel
 7. Entschuldigt: Reinhold Sojer, Ursin Jenni, Patrick Walser, Elisa Miniussis
 
 *Google Meet:*
