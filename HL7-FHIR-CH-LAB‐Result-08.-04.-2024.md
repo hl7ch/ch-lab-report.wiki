@@ -8,7 +8,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 1. Begrüssung
 2. Laborprojektgruppe
      * neue Mitglieder: 
-     * Austritte: Walter Fierz ist am 19. Februar 2024 leider verstorben.
+     * Austritte:
 3. Info Projektstand
      * HL7 Europe Laboratory Report, [neue ballotierte Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). 
      * Update CH ELM [here](https://fhir.ch/ig/ch-elm/index.html), Pilot mit 3 Laboren am Laufen, interessierte weitere Labore werden nächstens vom BAG kontaktiert zwecks onboarding mit limitierten Meldungen (anfangs nur Chlamydien und Gonokokken)
