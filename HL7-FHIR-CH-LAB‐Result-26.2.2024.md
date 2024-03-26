@@ -1,0 +1,28 @@
+See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir) and on [fhir zulip switzerland channel](https://chat.fhir.org/#narrow/stream/214781-switzerland).
+
+Note: Agenda items from participants are very welcome and can be communicated in advance to Marcel Hanselmann, project manager 'Laborprojektgruppe'.
+### VideoConference Mon 26.2.2024, 2:00 PM - 3:00 PM
+
+#### Agenda
+
+1. Begrüssung, Vorstellungsrunde
+2. Laborprojektgruppe
+     * Entstehung, frühere Projekte
+     * Beteiligte Organisationen: HL7, IHE, FAMH, SULM
+3. Info Projekt, Projektstand
+4. Timetable (HL7 Ballot)
+     * 10.05.2024 - IG delivery
+     * 14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter
+     * 17.05.2024 - Publication of FHIR IG's
+     * 05.08.2024 - End of registration for voting
+     * 06.08.2024 - Start of ballot
+     * 30.09.2024 - End of voting procedure
+     * 18.10.2024 - Publication of interim result of voting procedure to participants
+     * 29.11.2024 - Publication of result of voting procedure, start of objection period
+     * 13.12.2024 - End of objection period
+  [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
+5. Einführung: [20240226_Einführung](https://docs.google.com/presentation/u/0/d/1qMaQQxFB0b_9QHZnqDuDjK0DwRNA-YlqVLXUHmeRGiQ)
+6. Feedback
+7. Teilnehmer: Patrick Walser, Ursin Jenni, Petra Wöhler, Marie Louise Klein, Jürg Bleuer, Thomas Weilenmann, Mario Fischer, Mario Rauer, Anne Köhn, Michael Feuz, Chrisof Schneider, Mathias Walker, Marcel Hanselmann (13)
+note: The VideoCall will take place every 2 Weeks on each Monday 2:00 PM - 3:00 PM except cancelled
+
