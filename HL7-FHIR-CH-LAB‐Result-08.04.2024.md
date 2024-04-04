@@ -2,13 +2,17 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Note: Agenda items from participants are very welcome and can be communicated in advance to Marcel Hanselmann, project manager 'Laborprojektgruppe'.
 
-### VideoConference Mon 25.3.2024, 2:15 PM - 3:15 PM
+### VideoConference Mon 08.04.2024, 2:15 PM - 3:15 PM
 
 #### Agenda
 1. Begrüssung
 2. Laborprojektgruppe
      * neue Mitglieder: 
      * Austritte:
+4. Veranstaltungen
+      * 25.04.2024 [Fachtagung & Mitgliederversammlung 2024 HL7 und IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/fachtagung-mitgliederversammlung-2024/)
+      * 14.05.2024 [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/)
+      
 3. Info Projektstand
      * HL7 Europe Laboratory Report, [neue ballotierte Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). 
      * Update CH ELM [here](https://fhir.ch/ig/ch-elm/index.html), Pilot mit 3 Laboren am Laufen, interessierte weitere Labore werden nächstens vom BAG kontaktiert zwecks onboarding mit limitierten Meldungen (anfangs nur Chlamydien und Gonokokken)
