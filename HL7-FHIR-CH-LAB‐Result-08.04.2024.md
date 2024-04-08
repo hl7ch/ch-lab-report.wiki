@@ -27,8 +27,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * [#71](https://github.com/hl7ch/ch-lab-report/issues/71) Example for renal Insufficiency
 
 
-5. Teilnehmer: 
-7. Entschuldigt: 
+5. Teilnehmer: Thomas Weilenmann, Michael Feuz, Dejan Malesevic, Raphael Etter, Corina von Känel, 
+7. Entschuldigt: Peter Keller, Patrick Walser, Urs Jenni, Simon Walter, Verena Pfieger
 
 *Google Meet:*
 
