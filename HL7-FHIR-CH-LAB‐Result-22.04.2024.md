@@ -25,7 +25,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * [#69](https://github.com/hl7ch/ch-lab-report/issues/69) Observation grouper Categories
     * [#70](https://github.com/hl7ch/ch-lab-report/issues/70) Limit image size to 20 megabytes
     * [#71](https://github.com/hl7ch/ch-lab-report/issues/71) Example for renal Insufficiency
-
+    * [#73](https://github.com/hl7ch/ch-lab-report/issues/73) Results Blood Group, need Result document example.
 
 5. Teilnehmer: 
 7. Entschuldigt: 
