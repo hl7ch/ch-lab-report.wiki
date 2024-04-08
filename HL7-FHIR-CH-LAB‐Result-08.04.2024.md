@@ -30,6 +30,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 5. Teilnehmer: Thomas Weilenmann, Michael Feuz, Dejan Malesevic, Raphael Etter, Corina von Känel, 
 7. Entschuldigt: Peter Keller, Patrick Walser, Urs Jenni, Simon Walter, Verena Pfieger
+8. Next VideoCall: 22.04.2024 02:15 PM
 
 *Google Meet:*
 
