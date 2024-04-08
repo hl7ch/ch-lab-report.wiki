@@ -7,7 +7,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 #### Agenda
 1. Begrüssung
 2. Laborprojektgruppe
-     * neue Mitglieder: 
+     * neue Mitglieder: erstmals dabei Alexis Dumoulin, Hôpital du Valais
      * Austritte:
 4. Veranstaltungen
       * 25.04.2024 [Fachtagung & Mitgliederversammlung 2024 HL7 und IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/fachtagung-mitgliederversammlung-2024/)
