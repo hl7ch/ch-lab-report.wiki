@@ -17,9 +17,9 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * HL7 Europe Laboratory Report, [Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). 
      * CH ELM [here](https://fhir.ch/ig/ch-elm/index.html), Pilot mit 3 Laboren am Laufen, interessierte weitere Labore wurden vom BAG kontaktiert zwecks onboarding mit limitierten Meldungen (anfangs nur Chlamydien und Gonokokken)
      * Update CH LAB-Report, Changelog [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/changelog.html)
-     * eGFR Profiles and Examples: Artifacts [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/artifacts.html)
-     * Example 2-electrophoresis [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-2-electrophoresis.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport
-     * Example 3-breath-test [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-3-breath-test.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport
+     * eGFR Profiles and Examples: Artifacts [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/profiles.html)
+     * Example 2-electrophoresis [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-2-electrophoresis.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport. Additions, problems?
+     * Example 3-breath-test [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-3-breath-test.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport. Additions, problems?
 4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
     * [#68](https://github.com/hl7ch/ch-lab-report/issues/68) Do we need Observation Panel Profiles?
     * [#69](https://github.com/hl7ch/ch-lab-report/issues/69) Observation grouper Categories
