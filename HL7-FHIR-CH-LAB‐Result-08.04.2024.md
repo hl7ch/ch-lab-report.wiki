@@ -14,10 +14,10 @@ Note: Agenda items from participants are very welcome and can be communicated in
       * 14.05.2024 [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/)
       
 3. Info Projektstand
-     * HL7 Europe Laboratory Report, [neue ballotierte Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). 
-     * Update CH ELM [here](https://fhir.ch/ig/ch-elm/index.html), Pilot mit 3 Laboren am Laufen, interessierte weitere Labore werden nächstens vom BAG kontaktiert zwecks onboarding mit limitierten Meldungen (anfangs nur Chlamydien und Gonokokken)
+     * HL7 Europe Laboratory Report, [Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). 
+     * CH ELM [here](https://fhir.ch/ig/ch-elm/index.html), Pilot mit 3 Laboren am Laufen, interessierte weitere Labore wurden vom BAG kontaktiert zwecks onboarding mit limitierten Meldungen (anfangs nur Chlamydien und Gonokokken)
      * Update CH LAB-Report, Changelog [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/changelog.html)
-     * Panel and Single Test Observation, Artifacts [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/artifacts.html)
+     * eGFR Profiles and Examples: Artifacts [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/artifacts.html)
      * Example 2-electrophoresis [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-2-electrophoresis.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport
      * Example 3-breath-test [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-3-breath-test.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport
 4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
