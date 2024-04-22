@@ -6,6 +6,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 #### Agenda
 1. Begrüssung
+1. a) Buser Andreas (Stiftung Blutspendezentrum SRK beider Basel)
+   Aus organisatorischen Gründen vorgezogen: Andreas Buser wird zum Thema 'Datenaustausch zwischen Labor und Blutbank' Stellung nehmen.
 2. Laborprojektgruppe
      * neue Mitglieder: 
      * Austritte:
@@ -27,9 +29,22 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * [#71](https://github.com/hl7ch/ch-lab-report/issues/71) Example for renal Insufficiency
     * [#73](https://github.com/hl7ch/ch-lab-report/issues/73) Results Blood Group, need Result document example.
     * [#74](https://github.com/hl7ch/ch-lab-report/issues/74) Missing loinc codes for CH4 (and H2S) breath tests
-
-5. Teilnehmer: 
-7. Entschuldigt: 
+    * [#76](https://github.com/hl7ch/ch-lab-report/issues/76) eGFR CKD-EPI 2009 or 2021 formula)
+    * [#77](https://github.com/hl7ch/ch-lab-report/issues/77) Move Dependencies to CH ELM (Corina von Känel CISTEC)
+    * [#78](https://github.com/hl7ch/ch-lab-report/issues/78) CH LAB Observation Blood Group - Definitions (Corina von Känel CISTEC)
+5. Timetable (HL7 Ballot)
+     * 10.05.2024 - IG delivery
+     * 14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter
+     * 17.05.2024 - Publication of FHIR IG's
+     * 05.08.2024 - End of registration for voting
+     * 06.08.2024 - Start of ballot
+     * 30.09.2024 - End of voting procedure
+     * 18.10.2024 - Publication of interim result of voting procedure to participants
+     * 29.11.2024 - Publication of result of voting procedure, start of objection period
+     * 13.12.2024 - End of objection period
+  [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
+6. Teilnehmer: Andreas Buser, Corina von Känel, Dejan Malesevic, Elisa Miniussi, Peter Keller, Michael Feuz, Petra Wöhler, Thomas Weilenmann, Mathias Maitrejean (?), Patrick Walser (?), Reinhold Sojer (?), Simon Walter (?).
+7. Entschuldigt: Raphael Etter,
 
 *Google Meet:*
 
