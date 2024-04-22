@@ -6,7 +6,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 #### Agenda
 1. Begrüssung
-1. a) Buser Andreas (Stiftung Blutspendezentrum SRK beider Basel)
+1. Buser Andreas (Stiftung Blutspendezentrum SRK beider Basel)
    Aus organisatorischen Gründen vorgezogen: Andreas Buser wird zum Thema 'Datenaustausch zwischen Labor und Blutbank' Stellung nehmen.
 2. Laborprojektgruppe
      * neue Mitglieder: 
