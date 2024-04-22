@@ -15,7 +15,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
       
 3. Info Projektstand
      * HL7 Europe Laboratory Report, [neue ballotierte Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). 
-     * Update CH ELM [here](https://fhir.ch/ig/ch-elm/index.html), Pilot mit 3 Laboren am Laufen, interessierte weitere Labore werden nächstens vom BAG kontaktiert zwecks onboarding mit limitierten Meldungen (anfangs nur Chlamydien und Gonokokken)
+     * Update CH ELM [here](https://fhir.ch/ig/ch-elm/index.html), Pilot mit 3 Laboren am Laufen, interessierte weitere Labore werden vom BAG kontaktiert zwecks onboarding mit limitierten Meldungen (anfangs nur Chlamydien und Gonokokken, dann mit erweiterten Valusets der Erreger)
      * Update CH LAB-Report, Changelog [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/changelog.html)
      * Panel and Single Test Observation, Artifacts [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/artifacts.html)
      * Example 2-electrophoresis [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-2-electrophoresis.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport
@@ -27,8 +27,18 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * [#71](https://github.com/hl7ch/ch-lab-report/issues/71) Example for renal Insufficiency
     * [#73](https://github.com/hl7ch/ch-lab-report/issues/73) Results Blood Group, need Result document example.
     * [#74](https://github.com/hl7ch/ch-lab-report/issues/74) Missing loinc codes for CH4 (and H2S) breath tests
-
-5. Teilnehmer: 
+5. Timetable (HL7 Ballot)
+     * 10.05.2024 - IG delivery
+     * 14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter
+     * 17.05.2024 - Publication of FHIR IG's
+     * 05.08.2024 - End of registration for voting
+     * 06.08.2024 - Start of ballot
+     * 30.09.2024 - End of voting procedure
+     * 18.10.2024 - Publication of interim result of voting procedure to participants
+     * 29.11.2024 - Publication of result of voting procedure, start of objection period
+     * 13.12.2024 - End of objection period
+  [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
+6. Teilnehmer: 
 7. Entschuldigt: 
 
 *Google Meet:*
