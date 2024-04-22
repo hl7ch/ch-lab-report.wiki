@@ -5,9 +5,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
 ### VideoConference Mon 22.04.2024, 2:15 PM - 3:15 PM
 
 #### Agenda
-1. Begrüssung
-1. Buser Andreas (Stiftung Blutspendezentrum SRK beider Basel)
-   Aus organisatorischen Gründen vorgezogen: Andreas Buser wird zum Thema 'Datenaustausch zwischen Labor und Blutbank' Stellung nehmen.
+1. Begrüssung Buser Andreas (Stiftung Blutspendezentrum SRK beider Basel)
+1.    Aus organisatorischen Gründen vorgezogen: Andreas Buser wird zum Thema 'Datenaustausch zwischen Labor und Blutbank' Stellung nehmen.
 2. Laborprojektgruppe
      * neue Mitglieder: 
      * Austritte:
