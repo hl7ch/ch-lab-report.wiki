@@ -7,25 +7,21 @@ Note: Agenda items from participants are very welcome and can be communicated in
 #### Agenda
 1. Begrüssung
 2. Laborprojektgruppe
-     * neue Mitglieder: erstmals dabei Alexis Dumoulin, Hôpital du Valais
+     * neue Mitglieder:
      * Austritte:
 4. Veranstaltungen
-      * 25.04.2024 [Fachtagung & Mitgliederversammlung 2024 HL7 und IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/fachtagung-mitgliederversammlung-2024/)
-      * 14.05.2024 [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/)
-      
+     * 14.05.2024 [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/)   
 3. Info Projektstand
-     * HL7 Europe Laboratory Report, [Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). 
-     * CH ELM [here](https://fhir.ch/ig/ch-elm/index.html), Pilot mit 3 Laboren am Laufen, interessierte weitere Labore wurden vom BAG kontaktiert zwecks onboarding mit limitierten Meldungen (anfangs nur Chlamydien und Gonokokken)
      * Update CH LAB-Report, Changelog [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/changelog.html)
      * eGFR Profiles and Examples: Artifacts [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/profiles.html)
      * Example 2-electrophoresis [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-2-electrophoresis.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport. Additions, problems?
      * Example 3-breath-test [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-3-breath-test.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport. Additions, problems?
 4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
     * [#68](https://github.com/hl7ch/ch-lab-report/issues/68) Do we need Observation Panel Profiles?
-    * [#69](https://github.com/hl7ch/ch-lab-report/issues/69) Observation grouper Categories
     * [#70](https://github.com/hl7ch/ch-lab-report/issues/70) Limit image size to 20 megabytes
     * [#71](https://github.com/hl7ch/ch-lab-report/issues/71) Example for renal Insufficiency
     * [#73](https://github.com/hl7ch/ch-lab-report/issues/73) Results Blood Group, need Result document example.
+    * [#76](https://github.com/hl7ch/ch-lab-report/issues/76) eGFR CKD-EPI 2009 or 2021 formula
 
 
 5. Teilnehmer: Thomas Weilenmann, Michael Feuz, Dejan Malesevic, Raphael Etter, Corina von Känel, Alexis Dumoulin, Petra Wöhler
