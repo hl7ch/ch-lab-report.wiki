@@ -42,8 +42,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * 29.11.2024 - Publication of result of voting procedure, start of objection period
      * 13.12.2024 - End of objection period
   [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
-6. Teilnehmer: 
-7. Entschuldigt: 
+6. Teilnehmer: Dejan Malesevic, Peter Keller, Petra Wohler, Thomas Weilenmann, Andreas Buser, Elisa Miniussi, Patrick Walser, Reinhold Sojer,  Simon Walter
+7. Entschuldigt: Raphael Etter, Michael Feuz
 
 *Google Meet:*
 
