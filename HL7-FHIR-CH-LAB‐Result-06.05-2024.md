@@ -24,9 +24,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
          * [CBC Panel - Blood by Automated count](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ChLabObservation-CBC-panel.html)
          * [Renal Insufficiency Panel](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ch-lab-observation-renal-insufficiency-panel.html)
          * [Blood Group](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ch-lab-observation-blood-group.html)
-3. Diskussion: Interesse an weiteren Projekten?
-    * FHIR Implementationsguide Labor Katalog
-    * FHIR Implementationsguide Labor Auftrag (Weiterentwicklung)
+
 4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
     * [#68](https://github.com/hl7ch/ch-lab-report/issues/68) Do we need Observation Panel Profiles?
     * [#69](https://github.com/hl7ch/ch-lab-report/issues/69) Observation grouper Categories
@@ -45,6 +43,9 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * 29.11.2024 - Publication of result of voting procedure, start of objection period
      * 13.12.2024 - End of objection period
   [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
+5. Diskussion: Interesse an weiteren Projekten?
+    * FHIR Implementationsguide Labor Katalog
+    * FHIR Implementationsguide Labor Auftrag (Weiterentwicklung)
 6. Teilnehmer: Dejan Malesevic, Peter Keller, Petra Wohler, Thomas Weilenmann, Andreas Buser, Elisa Miniussi, Patrick Walser, Reinhold Sojer,  Simon Walter
 7. Entschuldigt: Raphael Etter, Michael Feuz
 
