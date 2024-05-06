@@ -14,7 +14,9 @@ Note: Agenda items from participants are very welcome and can be communicated in
       * 14.05.2024 [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/)
       
 3. Info Projektstand
+
          * [Renal Insufficiency Panel](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ch-lab-observation-renal-insufficiency-panel.html)
+
          * [Blood Group](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ch-lab-observation-blood-group.html)
              * ValueSet: Results Blood Group - IPS (https://hl7.org/fhir/uv/ips/STU1.1/ValueSet-results-blood-group-uv-ips.html)
              * Example reporting the BloodGroup, Rhd and Coombs-Test Result as HTML Table (https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroupFreeText.html)
