@@ -14,16 +14,12 @@ Note: Agenda items from participants are very welcome and can be communicated in
       * 14.05.2024 [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/)
       
 3. Info Projektstand
-     * HL7 Europe Laboratory Report, [neue ballotierte Version 0.2.0-ci](https://build.fhir.org/ig/hl7-eu/laboratory/branches/master/index.html). 
-     * Update CH ELM [here](https://fhir.ch/ig/ch-elm/index.html), Pilot mit 3 Laboren am Laufen, interessierte weitere Labore werden vom BAG kontaktiert zwecks onboarding mit limitierten Meldungen (anfangs nur Chlamydien und Gonokokken, dann mit erweiterten Valusets der Erreger)
-     * Update CH LAB-Report, Changelog [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/changelog.html)
-     * Panel and Single Test Observation, Artifacts [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/artifacts.html)
-     * Example 2-electrophoresis [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-2-electrophoresis.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport
-     * Example 3-breath-test [here](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-3-breath-test.html), note: image is located as base64 encoded text in presentedForm element in diagnosticReport
-     * Observation Laboratory Result Panels as FHIR Profiles
-         * [CBC Panel - Blood by Automated count](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ChLabObservation-CBC-panel.html)
          * [Renal Insufficiency Panel](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ch-lab-observation-renal-insufficiency-panel.html)
          * [Blood Group](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ch-lab-observation-blood-group.html)
+             * ValueSet: Results Blood Group - IPS (https://hl7.org/fhir/uv/ips/STU1.1/ValueSet-results-blood-group-uv-ips.html)
+             * Example reporting the BloodGroup, Rhd and Coombs-Test Result as HTML Table (https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroupFreeText.html)
+             * Example reporting Blood Group and RhD Result combined and coded with SNOMED CT (https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroupSimple.html)
+             * - Example reporting Blood Group and RhD Result separately and coded with SNOMED CT (https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup.html)
 
 4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
     * [#68](https://github.com/hl7ch/ch-lab-report/issues/68) Do we need Observation Panel Profiles?
