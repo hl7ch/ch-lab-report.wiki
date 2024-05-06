@@ -44,8 +44,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
 5. Diskussion: Interesse an weiteren Projekten?
     * FHIR Implementationsguide Labor Katalog
     * FHIR Implementationsguide Labor Auftrag (Weiterentwicklung)
-6. Teilnehmer: Dejan Malesevic, Peter Keller, Petra Wohler, Thomas Weilenmann, Andreas Buser, Elisa Miniussi, Patrick Walser, Reinhold Sojer, Corina von Känel, Elena Dumont, Simon Walter
-7. Entschuldigt: Raphael Etter, Michael Feuz, Mathias Walker
+6. Teilnehmer: Dejan Malesevic, Petra Wohler, Thomas Weilenmann, Andreas Buser, Patrick Walser, Corina von Känel, Elena Dumont
+7. Entschuldigt: Raphael Etter, Michael Feuz, Mathias Walker, Peter Keller, , Elisa Miniussi, Reinhold Sojer, Simon Walter, Jürg Bleuer, Mario Fischer, Alexis Dumoulin
 
 *Google Meet:*
 
