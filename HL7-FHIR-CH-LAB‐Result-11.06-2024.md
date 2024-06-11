@@ -19,8 +19,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
       * Blood Group ValueSets in CH LAB-Report:
           * [ValueSet: ChLab BloodGroup Antibody Screen Tests](http://fhir.ch/ig/ch-lab-report/ValueSet/ch-lab-bloodgroup-antibody-screen) 2 SNOMED CT concepts, already in 1.0.0.0-ballot
           * [ValueSet: CH LAB BloodGroup Antibody Result](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/ValueSet-ch-lab-bloodgroup-antibody-vs.html) 694 SNOMED CT concepts, already in 1.0.0.0-ballot
-          * [Example reporting Blood Group and RhD Result combined and coded with SNOMED CT](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroupSimple.html)
-          * [Example reporting Blood Group and RhD Result separately and coded with SNOMED CT: omitted](#)
+          * [ValueSet: CH LAB BloodGroup Antibody Screen Tests Result](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/ValueSet-ch-lab-bloodgroup-antibody-screen-result-vs.html)
+          * [ValuesSet: CH LAB BloodGroup Immunohematology Tests (SNOMED CT coded procedures)](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/ValueSet-ch-lab-bloodgroup-immuno-hematology-vs.html)
 
 
 4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
