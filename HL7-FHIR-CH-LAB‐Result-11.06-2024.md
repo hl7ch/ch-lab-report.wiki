@@ -23,7 +23,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
           * [ValuesSet: CH LAB BloodGroup Immunohematology Tests (SNOMED CT coded procedures)](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/ValueSet-ch-lab-bloodgroup-immuno-hematology-vs.html)
 
 
-4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
+4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues)
      
 5. Timetable (HL7 Ballot)
      
