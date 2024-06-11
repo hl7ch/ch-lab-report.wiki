@@ -21,6 +21,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
           * [Example reporting Blood Group and RhD Result combined and coded with SNOMED CT](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroupSimple.html)
           * [Example reporting Blood Group and RhD Result separately and coded with SNOMED CT: omitted](#)
 
+
 4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
      
 5. Timetable (HL7 Ballot)
