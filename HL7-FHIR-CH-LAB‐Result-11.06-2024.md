@@ -16,8 +16,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
       * Blood Group ValueSets from IPS:
           * [ValueSet: Results Blood Group - IPS](http://hl7.org/fhir/uv/ips/ValueSet/results-blood-group-uv-ips): 207 SNOMED CT concepts
           * [ValueSet: Results Blood Group - SNOMED CT IPS Free Set](http://hl7.org/fhir/uv/ips/ValueSet/results-blood-group-snomed-ct-ips-free-set) 17 SNOMED CT concepts
-      * Blod Group ValueSets in CH LAB-Report:
-          * [ValueSet: ChLab BloodGroup Antibody Screen Tests](http://fhir.ch/ig/ch-lab-report/ValueSet/ch-lab-bloodgroup-antibody-screen] 2 SNOMED CT concepts, already in 1.0.0.0-ballot
+      * Blood Group ValueSets in CH LAB-Report:
+          * [ValueSet: ChLab BloodGroup Antibody Screen Tests](http://fhir.ch/ig/ch-lab-report/ValueSet/ch-lab-bloodgroup-antibody-screen) 2 SNOMED CT concepts, already in 1.0.0.0-ballot
           * [ValueSet: CH LAB BloodGroup Antibody Result](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/ValueSet-ch-lab-bloodgroup-antibody-vs.html) 694 SNOMED CT concepts, already in 1.0.0.0-ballot
           * [Example reporting Blood Group and RhD Result combined and coded with SNOMED CT](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroupSimple.html)
           * [Example reporting Blood Group and RhD Result separately and coded with SNOMED CT: omitted](#)
