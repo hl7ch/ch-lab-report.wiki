@@ -24,5 +24,5 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 
 6. Teilnehmer: Schachlitz Florian, Patrick Walser (?), Weilenmann Thomas, Keller Peter, Feuz Michael, Malesevic Dejan (?)
-7. Entschuldigt: Buser Andreas, Sojer Reinhold, Dumont Elena, 
+7. Entschuldigt: Buser Andreas, Sojer Reinhold, Dumont Elena, Jolo Patrick
 	
