@@ -7,17 +7,22 @@ Note: Agenda items from participants are very welcome and can be communicated in
 #### Agenda
 1. Begrüssung
 2. Laborprojektgruppe
-     * neue Mitglieder: Michael Nagler (Insel Bern)
+     * neue Mitglieder:
      * Austritte:
-4. Veranstaltungen
-      * 12.11.2024 [https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-12-november-2024/)
-      
-3. Info Projektstand
+3. Veranstaltungen
+      * 12.11.2024 [Technisches Komitee Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-12-november-2024/)    
+4. Info Projektstand
 	* [CH LAB-Order (R4) 2.0.0 - trial-use](https://fhir.ch/ig/ch-lab-order/index.html): Die gewünschten Anpassungen aus dem 2.0.0. ballot wurden gemacht, die Objection sind zurückgezogen. Für den diesjährigen ballot hat die Zeit leider nicht mehr gereicht. Das Austauschformat steht nun zur Verfügung, Änderungsvorchläge können jederzeit vorgebracht werden (Im footer der Website: Propose a change).
 	* [CH LAB-Report (R4) 1.0.0-ballot - ballot](https://fhir.ch/ig/ch-lab-report/index.html): Es ergaben sich 13 positive und 3 negative Kommentare. Wir müssen uns vorrangig mit den negativen Kommentaren beschäftigen. Ich werde bis zum 14.10.2024 entsprechende Vorschläge machen, und bitte Euch, diese 3 Issues anzuschauen. Wir hatten davor auch schon Diskussionen zu diesem Thema.
-4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
-    * [#102](https://github.com/hl7ch/ch-lab-report/issues/102) CH LAB Observation Results: eGFR - CKD-EPI(ASR) Profile for females (Michael Rebsamen, Universitätsklinik Balgrist)
-    * [#103](https://github.com/hl7ch/ch-lab-report/issues/103) CH LAB Observation Results: eGFR - CKD-EPI(ASR) Profile for females (Michael Rebsamen, Universitätsklinik Balgrist) 
-    * [#104](https://github.com/hl7ch/ch-lab-report/issues/104) CH LAB Observation Results: Amount of dedicated profiles
- 
+5. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
+    * [#102](https://github.com/hl7ch/ch-lab-report/issues/102) CH LAB Observation Results: eGFR - CKD-EPI(ASR) Profile for females (Michael Rebsamen, Universitätsklinik Balgrist).\ Solution: move all referenceRanges into examples
+
+    * [#103](https://github.com/hl7ch/ch-lab-report/issues/103) CH LAB Observation Results: eGFR - CKD-EPI(ASR) Profile for females (Michael Rebsamen, Universitätsklinik Balgrist). \Solution: since eGFR Profiles for males and females will be merged, this issue becomes obsolete. 
+
+    * [#104](https://github.com/hl7ch/ch-lab-report/issues/104) CH LAB Observation Results: Amount of dedicated profiles\ Solution: Profiles eGFR_CKD_EPI_2021 based on Creatinine and Creatinine + Cystatin-C are merged. Profiles ChLabErythrocyteDistributionWidth entitic volume and ratio are merged
+    * [Profiles](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/profiles.html)
+
+
+6. Teilnehmer: Schachlitz Florian, Patrick Walser (?), Weilenmann Thomas, Keller Peter, Michael Feuz
+7. Entschuldigt: Buser Andreas, Sojer Reinhold, Dumont Elena, 
 	
