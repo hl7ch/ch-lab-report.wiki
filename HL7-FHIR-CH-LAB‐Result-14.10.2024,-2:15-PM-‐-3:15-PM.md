@@ -17,9 +17,9 @@ Note: Agenda items from participants are very welcome and can be communicated in
 5. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
     * [#102](https://github.com/hl7ch/ch-lab-report/issues/102) CH LAB Observation Results: eGFR - CKD-EPI(ASR) Profile for females (Michael Rebsamen, Universitätsklinik Balgrist).<br> Solution: move all referenceRanges into examples
 
-    * [#103](https://github.com/hl7ch/ch-lab-report/issues/103) CH LAB Observation Results: eGFR - CKD-EPI(ASR) Profile for females (Michael Rebsamen, Universitätsklinik Balgrist). \Solution: since eGFR Profiles for males and females will be merged, this issue becomes obsolete. 
+    * [#103](https://github.com/hl7ch/ch-lab-report/issues/103) CH LAB Observation Results: eGFR - CKD-EPI(ASR) Profile for females (Michael Rebsamen, Universitätsklinik Balgrist).<br>Solution: since eGFR Profiles for males and females will be merged, this issue becomes obsolete. 
 
-    * [#104](https://github.com/hl7ch/ch-lab-report/issues/104) CH LAB Observation Results: Amount of dedicated profiles\ Solution: Profiles eGFR_CKD_EPI_2021 based on Creatinine and Creatinine + Cystatin-C are merged. Profiles ChLabErythrocyteDistributionWidth entitic volume and ratio are merged
+    * [#104](https://github.com/hl7ch/ch-lab-report/issues/104) CH LAB Observation Results: Amount of dedicated profiles<br> Solution: Profiles eGFR_CKD_EPI_2021 based on Creatinine and Creatinine + Cystatin-C are merged. Profiles ChLabErythrocyteDistributionWidth entitic volume and ratio are merged
     * [Profiles](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/profiles.html)
 
 
