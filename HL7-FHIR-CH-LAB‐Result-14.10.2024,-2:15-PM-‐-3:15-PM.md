@@ -23,6 +23,6 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * [Profiles](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/profiles.html)
 
 
-6. Teilnehmer: Schachlitz Florian, Patrick Walser (?), Weilenmann Thomas, Keller Peter, Feuz Michael, Malesevic Dejan (?), Wöhler Petra, Bleuer Jürg
+6. Teilnehmer: Schachlitz Florian, Patrick Walser (?), Weilenmann Thomas, Keller Peter, Feuz Michael, Malesevic Dejan (?), Wöhler Petra, Bleuer Jürg, Grob René
 7. Entschuldigt: Buser Andreas, Sojer Reinhold, Dumont Elena, Jolo Patrick
 	
