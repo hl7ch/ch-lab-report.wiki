@@ -9,9 +9,15 @@ Note: Agenda items from participants are very welcome and can be communicated in
 2. Laborprojektgruppe
      * neue Mitglieder:
      * Austritte:
-3. Veranstaltungen
+3. Veranstaltungen und Termine
       * 12.11.2024 [Technisches Komitee Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-12-november-2024/)    
+      * 18.10.2024 - Veröffentlichung des Zwischenergebnisses des Abstimmungsverfahrens an die Teilnehmer
+      * 29.11.2024 - Veröffentlichung des Ergebnisses des Abstimmungsverfahrens, Beginn der Einspruchsfrist
+      * 13.12.2024 - Ende der Einspruchsfrist
+
 4. Info Projektstand
+
+
 	* [CH LAB-Order (R4) 2.0.0 - trial-use](https://fhir.ch/ig/ch-lab-order/index.html): Die gewünschten Anpassungen aus dem 2.0.0. ballot wurden gemacht, die Objection sind zurückgezogen. Für den diesjährigen ballot hat die Zeit leider nicht mehr gereicht. Das Austauschformat steht nun zur Verfügung, Änderungsvorchläge können jederzeit vorgebracht werden (Im footer der Website: Propose a change).
 	* [CH LAB-Report (R4) 1.0.0-ballot - ballot](https://fhir.ch/ig/ch-lab-report/index.html): Es ergaben sich 13 positive und 3 negative Kommentare. Wir müssen uns vorrangig mit den negativen Kommentaren beschäftigen. Ich werde bis zum 14.10.2024 entsprechende Vorschläge machen, und bitte Euch, diese 3 Issues anzuschauen. Wir hatten davor auch schon Diskussionen zu diesem Thema.
 5. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
