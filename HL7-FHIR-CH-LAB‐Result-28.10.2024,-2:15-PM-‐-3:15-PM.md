@@ -23,8 +23,12 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * [#103](https://github.com/hl7ch/ch-lab-report/issues/103) CH LAB Observation Results: eGFR - CKD-EPI(ASR) Profile for females (Michael Rebsamen, Universitätsklinik Balgrist).<br>Solution: since eGFR Profiles for males and females will be merged, this issue becomes obsolete. 
 
     * [#104](https://github.com/hl7ch/ch-lab-report/issues/104) CH LAB Observation Results: Amount of dedicated profiles<br> Solution: Profiles eGFR_CKD_EPI_2021 based on Creatinine and Creatinine + Cystatin-C are merged. Profiles ChLabErythrocyteDistributionWidth entitic volume and ratio are merged
-    * [#77](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/profiles.html)
-
+    * [#77](https://github.com/hl7ch/ch-lab-report/issues/77) The graphic 'Resoure Overview' has been removed and displayed as a link to the Profiles page.
+    * [#78](https://github.com/hl7ch/ch-lab-report/issues/78) CH LAB Observation Blood Group - Definitions: Add Examples:
+        - [Blood Group ABO Rh Panel](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupPanel.html)
+        - [Blood Group Panel with Component ABO and Component Rh](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupComponent.html)
+        - - [Blood Group Panel with Component ABO and Component Rh resulting Weak D](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupComponentWeakD.html)
+        - [Blood Group Rh combined](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupSimple.html)
 
 
 6. Teilnehmer: Schachlitz Florian, Weilenmann Thomas, Keller Peter, Feuz Michael, Malesevic Dejan (?), Wöhler Petra, Bleuer Jürg, Grob René
