@@ -24,6 +24,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
     * [#104](https://github.com/hl7ch/ch-lab-report/issues/104) CH LAB Observation Results: Amount of dedicated profiles<br> Solution: Profiles eGFR_CKD_EPI_2021 based on Creatinine and Creatinine + Cystatin-C are merged. Profiles ChLabErythrocyteDistributionWidth entitic volume and ratio are merged
 
+    * [Negativer Kommentar CH LAB-Report](https://www.dropbox.com/preview/HL7-Vorstand/01_Projekte_aktiv/HL7chBallots/20241023_ChLabReport_AufloesungNegativerKommentar.pdf)
+
     * [Profile page](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/profiles.html)
  
     * [#78](https://github.com/hl7ch/ch-lab-report/issues/78) CH LAB Observation Blood Group - Definitions: Add Examples:
