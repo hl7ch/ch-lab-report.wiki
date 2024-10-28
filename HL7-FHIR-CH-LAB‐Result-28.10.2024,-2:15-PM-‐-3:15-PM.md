@@ -31,6 +31,6 @@ Note: Agenda items from participants are very welcome and can be communicated in
         - [Blood Group Rh combined](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupSimple.html)
 
 
-6. Teilnehmer: Schachlitz Florian, Weilenmann Thomas, Keller Peter, Feuz Michael, Malesevic Dejan (?), Wöhler Petra, Bleuer Jürg, Grob René
-7. Entschuldigt: Buser Andreas, Sojer Reinhold, Dumont Elena, Walser Patrick, Jolo Patrick
+6. Teilnehmer: Keller Peter, Feuz Michael, Jolo Patrick, 
+7. Entschuldigt: Dumont Elena, Weilenmann Thomas
 	
