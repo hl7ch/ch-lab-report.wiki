@@ -8,7 +8,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 1. Begrüssung
 2. Laborprojektgruppe
      * neue Mitglieder:
-     * Austritte:
+     * Austritte: Alexis Dumoulin, Hôpital du Valais 
 3. Veranstaltungen und Termine
       * 12.11.2024 [Technisches Komitee Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-12-november-2024/)    
       * 29.11.2024 - Veröffentlichung des Ergebnisses des Abstimmungsverfahrens, Beginn der Einspruchsfrist
