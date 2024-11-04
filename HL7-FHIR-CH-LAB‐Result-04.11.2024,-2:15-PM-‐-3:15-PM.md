@@ -33,9 +33,13 @@ Note: Agenda items from participants are very welcome and can be communicated in
         - [Blood Group Panel with Component ABO and Component Rh](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupComponent.html)
         - [Blood Group Rh combined](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupSimple.html)
         - [Blood Group Panel with Component ABO and Component Rh resulting Weak D](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-78/Observation-BloodGroupComponentWeakD.html)
-        
+
+        - [Blood Group Panel with Component ABO and Component Rh resulting Weak D](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-78/Observation-BloodGroupCompAB0CompRhDAT.html)
+        - [Blood Group Panel with Component ABO and Component Rh resulting Weak D](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-78/Observation-BloodGroupCompAB0CompRhDAT.html)
+         - [Blood Group Panel with Component ABO and Component Rh resulting Weak D](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-78/Observation-BloodGroupCompAB0CompRhDAntibodies.html)
 
 
-6. Teilnehmer: Keller Peter, Feuz Michael, Petra Wöhler, Florian Schachlitz
-7. Entschuldigt: Dumont Elena, Weilenmann Thomas
+
+6. Teilnehmer: Keller Peter, Feuz Michael, Petra Wöhler, Florian Schachlitz, Weilenmann Thomas
+7. Entschuldigt: Dumont Elena, 
 	
