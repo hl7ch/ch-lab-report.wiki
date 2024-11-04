@@ -31,8 +31,9 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * [#78](https://github.com/hl7ch/ch-lab-report/issues/78) CH LAB Observation Blood Group - Definitions: Add Examples:
         - [Blood Group ABO Rh Panel](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupPanel.html)
         - [Blood Group Panel with Component ABO and Component Rh](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupComponent.html)
-        - [Blood Group Panel with Component ABO and Component Rh resulting Weak D](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-78/Observation-BloodGroupComponentWeakD.html)
         - [Blood Group Rh combined](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupSimple.html)
+        - [Blood Group Panel with Component ABO and Component Rh resulting Weak D](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-78/Observation-BloodGroupComponentWeakD.html)
+        
 
 
 6. Teilnehmer: Keller Peter, Feuz Michael, Petra Wöhler, Florian Schachlitz
