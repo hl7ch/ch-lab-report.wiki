@@ -17,7 +17,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 4. Info Projektstand
 
 
-5. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
+5. [Open issues](https://github.com/hl7ch/ch-lab-report/issues)
     * [#102](https://github.com/hl7ch/ch-lab-report/issues/102) CH LAB Observation Results: eGFR - CKD-EPI(ASR) Profile for females (Michael Rebsamen, Universitätsklinik Balgrist).<br> Solution: move all referenceRanges into examples
 
     * [#103](https://github.com/hl7ch/ch-lab-report/issues/103) CH LAB Observation Results: eGFR - CKD-EPI(ASR) Profile for females (Michael Rebsamen, Universitätsklinik Balgrist).<br>Solution: since eGFR Profiles for males and females will be merged, this issue becomes obsolete. 
