@@ -39,5 +39,5 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 
 6. Teilnehmer: Keller Peter, Feuz Michael, Petra Wöhler, Florian Schachlitz, Weilenmann Thomas
-7. Entschuldigt: Dumont Elena, Jürg Bleuer, Verena Pflieger, Reinhold Sojer, Anddreas Buser, Mathias Maitrejean
+7. Entschuldigt: Dumont Elena, Jürg Bleuer, Verena Pflieger, Reinhold Sojer, Andreas Buser, Mathias Maitrejean
 	
