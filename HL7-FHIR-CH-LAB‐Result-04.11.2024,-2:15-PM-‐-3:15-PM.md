@@ -34,9 +34,9 @@ Note: Agenda items from participants are very welcome and can be communicated in
         - [Blood Group Rh combined](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupSimple.html)
         - [Blood Group Panel with Component ABO and Component Rh resulting Weak D](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-78/Observation-BloodGroupComponentWeakD.html)
 
-        - [Blood Group Panel with Component ABO and Component Rh resulting Weak D](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-78/Observation-BloodGroupCompAB0CompRhDAT.html)
-        - [Blood Group Panel with Component Antibody screen test and DAT test](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-78/Observation-BloodGroupCompAB0CompRhDAT.html)
-         - [Blood Group Panel with Component ABO, Component RhD, Rh Genotype and Result Antibodies](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-78/Observation-BloodGroupCompAB0CompRhDAntibodies.html)
+        - [Blood Group Panel with Component ABO and Component Rh resulting Weak D](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-116/Observation-BloodGroupCompAB0CompRhDAT.html)
+        - [Blood Group Panel with Component Antibody screen test and DAT test](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-116/Observation-BloodGroupCompAB0CompRhDAT.html)
+         - [Blood Group Panel with Component ABO, Component RhD, Rh Genotype and Result Antibodies](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue-116/Observation-BloodGroupCompAB0CompRhDAntibodies.html)
 
 
 
