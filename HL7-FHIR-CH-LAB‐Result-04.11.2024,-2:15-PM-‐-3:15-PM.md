@@ -29,6 +29,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * [#70](https://github.com/hl7ch/ch-lab-report/issues/70) New Tab [Guidance](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/guidance.html)
     * [#74](https://github.com/hl7ch/ch-lab-report/issues/74) Missing LOINC code for CH4 [breath test](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-3-breath-test.html)
     * [#78](https://github.com/hl7ch/ch-lab-report/issues/78) CH LAB Observation Blood Group - Definitions: Add Examples:
+        - [#73](https://github.com/hl7ch/ch-lab-report/issues/73) Examples from Corina von Känel
         - [Blood Group ABO Rh Panel](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupPanel.html)
         - [Blood Group Panel with Component ABO and Component Rh](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupComponent.html)
         - [Blood Group Rh combined](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupSimple.html)
