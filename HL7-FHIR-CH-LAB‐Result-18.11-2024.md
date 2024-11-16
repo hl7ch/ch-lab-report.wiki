@@ -18,6 +18,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 
 5. [Open issues](https://github.com/hl7ch/ch-lab-report/issues)
+    * [CH LAB-Report]
     
     
     * [#78](https://github.com/hl7ch/ch-lab-report/issues/78) CH LAB Observation Blood Group - Definitions: Add Examples:
