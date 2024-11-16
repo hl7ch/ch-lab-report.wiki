@@ -18,16 +18,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 
 5. [Open issues](https://github.com/hl7ch/ch-lab-report/issues)
-    * [#102](https://github.com/hl7ch/ch-lab-report/issues/102) CH LAB Observation Results: eGFR - CKD-EPI(ASR) Profile for females (Michael Rebsamen, Universitätsklinik Balgrist).<br> Solution: move all referenceRanges into examples
-
-    * [#103](https://github.com/hl7ch/ch-lab-report/issues/103) CH LAB Observation Results: eGFR - CKD-EPI(ASR) Profile for females (Michael Rebsamen, Universitätsklinik Balgrist).<br>Solution: since eGFR Profiles for males and females will be merged, this issue becomes obsolete. 
-
-    * [#104](https://github.com/hl7ch/ch-lab-report/issues/104) CH LAB Observation Results: Amount of dedicated profiles<br> Solution: Profiles eGFR_CKD_EPI_2021 based on Creatinine and Creatinine + Cystatin-C are merged. Profiles ChLabErythrocyteDistributionWidth entitic volume and ratio are merged
-
-    * [Negativer Kommentar CH LAB-Report](https://www.dropbox.com/preview/HL7-Vorstand/01_Projekte_aktiv/HL7chBallots/20241023_ChLabReport_AufloesungNegativerKommentar.pdf)
-
-    * [#70](https://github.com/hl7ch/ch-lab-report/issues/70) New Tab [Guidance](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/guidance.html) Limit image size to 20 megabytes
-    * [#74](https://github.com/hl7ch/ch-lab-report/issues/74) Missing LOINC code for CH4 [breath test](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Bundle-LabResultReport-3-breath-test.html)
+    
+    
     * [#78](https://github.com/hl7ch/ch-lab-report/issues/78) CH LAB Observation Blood Group - Definitions: Add Examples:
         - [#73](https://github.com/hl7ch/ch-lab-report/issues/73) Examples from Corina von Känel
         - [Blood Group ABO Rh Panel](https://build.fhir.org/ig/hl7ch/ch-lab-report/Observation-BloodGroupPanel.html)
