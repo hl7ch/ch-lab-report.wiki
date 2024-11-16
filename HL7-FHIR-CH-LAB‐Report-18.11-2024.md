@@ -21,7 +21,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * [Profile: CH LAB-Report Observation Results: Blood Group](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/StructureDefinition-ch-lab-observation-blood-group.html)
     
     
-    * [#73](https://github.com/hl7ch/ch-lab-report/issues/73) Examples from Corina von Känel: coded results
+    * [#73](https://github.com/hl7ch/ch-lab-report/issues/73) Examples from Corina von Känel: <i>coded results</i>
         1. [Example Observation: Blood Group coded result Panel with Component ABO, Component RhD, Date, Period and Result Antibodies](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-codedResult-1.html) 
         2. [Example Observation: Blood Group coded result Panel with Component Antibody screen test and DAT test](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-codedResult-2.html)
         3. [Example Observation: Blood Group coded Result Panel with Component ABO and RhD, Component Rh Genotype and Component Result Antibodies](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-codedResult-3.html)
