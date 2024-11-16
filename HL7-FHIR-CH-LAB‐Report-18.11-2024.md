@@ -26,9 +26,10 @@ Note: Agenda items from participants are very welcome and can be communicated in
         2. [Example Observation: Blood Group coded result Panel with Component Antibody screen test and DAT test](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-codedResult-2.html)
         3. [Example Observation: Blood Group coded Result Panel with Component ABO and RhD, Component Rh Genotype and Component Result Antibodies](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-codedResult-3.html)
 
-    * [#73](https://github.com/hl7ch/ch-lab-report/issues/73) Examples from Corina von Känel: free text results
-        - [#73](https://github.com/hl7ch/ch-lab-report/issues/73)
-        -
+    * [#73](https://github.com/hl7ch/ch-lab-report/issues/73) Examples from Corina von Känel: <i>free text results</i>
+        1. [Example Observation: Blood Group Free Text Tesult Panel with Component ABO, Component RhD, Date, Period and Result Antibodies](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-freeTextResult-1.html)
+        2. [Example Observation: Blood Group free Text Result Panel with Component Antibody screen test and DAT test](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-freeTextResult-2.html)
+        3. []()
 
 
 6. Teilnehmer: Keller Peter, Feuz Michael, Petra Wöhler, Florian Schachlitz, Weilenmann Thomas
