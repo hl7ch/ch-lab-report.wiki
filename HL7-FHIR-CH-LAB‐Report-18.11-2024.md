@@ -27,7 +27,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
         3. [Example Observation: Blood Group coded Result Panel with Components Hemoglobine, ABO, RhD, Rh Phenotype and Antibody Results](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-codedResult-3.html)
 
     * [#73](https://github.com/hl7ch/ch-lab-report/issues/73) Examples from Corina von Känel: <i>free text results</i>
-        1. [Example Observation: Blood Group Free Text Tesult Panel with Components ABO, RhD, Date, Period and Antibody Results](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-freeTextResult-1.html)
+        1. [Example Observation: Blood Group free Text Tesult Panel with Components ABO, RhD, Date, Period and Antibody Results](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-freeTextResult-1.html)
         2. [Example Observation: Blood Group free Text Result Panel with Components ABO, RhD, Antibody Screen Test and DAT](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-freeTextResult-2.html)
         3. [Example Observation: Blood Group free Text Result Panel with Components Hemoglobine, ABO, RhD, Rh Phenotype and Antibody Results](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-freeTextResult-3.html)
 
