@@ -36,6 +36,6 @@ Note: Agenda items from participants are very welcome and can be communicated in
         - [Resource Profile: CH LAB-Report Device: TestKit](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue107/StructureDefinition-ch-lab-report-device-test-kit.html)
 
 
-6. Teilnehmer: Dumont Elena, Feuz Michael, Keller Peter, Petra Wöhler, Weilenmann Thomas
-7. Entschuldigt:  Florian Schachlitz, Jürg Bleuer, Verena Pflieger, Andreas Buser(?), Patrick Walser(?), Reinhold Sojer(?)
+6. Teilnehmer: Feuz Michael, Keller Peter, Petra Wöhler, Weilenmann Thomas
+7. Entschuldigt: Dumont Elena, Florian Schachlitz, Jürg Bleuer, Verena Pflieger, Andreas Buser(?), Patrick Walser(?), Reinhold Sojer(?)
 	
