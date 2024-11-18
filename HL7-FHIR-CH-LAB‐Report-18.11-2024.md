@@ -33,6 +33,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
     * [#107](https://github.com/hl7ch/ch-lab-report/issues/107) Must Support 
         - [Resource Profile: CH LAB-Report Device: Analyzer](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue107/StructureDefinition-ch-lab-report-device-analyzer.html)
+        - [Resource Profile: CH LAB-Report Device: TestKit](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/issue107/StructureDefinition-ch-lab-report-device-test-kit.html)
 
 
 6. Teilnehmer: Dumont Elena, Feuz Michael, Keller Peter, Petra Wöhler, Weilenmann Thomas
