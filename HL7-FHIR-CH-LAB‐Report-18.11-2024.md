@@ -32,6 +32,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
         3. [Example Observation: Blood Group free Text Result Panel with Components Hemoglobine, ABO, RhD, Rh Phenotype and Antibody Results](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroup-freeTextResult-3.html)
 
     * [#107](https://github.com/hl7ch/ch-lab-report/issues/107) Must Support 
+        - [Resource Profile: CH LAB-Report Device: Analyzer](file:///home/lpg/workspace/ch-lab/ch-lab-report/output/StructureDefinition-ch-lab-report-device-analyzer.html)
+
 
 6. Teilnehmer: Dumont Elena, Feuz Michael, Keller Peter, Petra Wöhler, Weilenmann Thomas
 7. Entschuldigt:  Florian Schachlitz, Jürg Bleuer, Verena Pflieger, Andreas Buser(?), Patrick Walser(?), Reinhold Sojer(?)
